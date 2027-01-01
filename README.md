@@ -2,7 +2,7 @@
 
 Tradução não oficial, feita por fãs, para a **versão 3.0.3** do jogo na Nintendo Switch com Atmosphère.
 
-- **Tratamento por tu** em todos os diálogos, como nos outros jogos da série em português
+- **Tratamento por tu** nos diálogos
 - Vocabulário e expressões de Portugal, com trocadilhos e piadas adaptados
 - Nomes dos habitantes e as suas expressões reescritos (Bitoque, Salpicão, Farrusco…)
 - Logótipo e letreiros em português (Loja Nook, Cafetaria…)

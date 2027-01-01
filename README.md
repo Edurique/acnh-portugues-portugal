@@ -8,30 +8,35 @@ Tradução não oficial, feita por fãs, para a **versão 3.0.3** do jogo na Nin
 - Logótipo e letreiros em português (Loja Nook, Cafetaria…)
 - Funciona com a consola em inglês, em jogos europeus e americanos
 
-## O que precisas
+## ⬇️ Download
 
-1. Uma Switch com Atmosphère e a tua própria cópia do jogo, atualizada para a 3.0.3
-2. O mod de tradução brasileira **ACNH 2.5.3**, do canal [eu sou o depois](https://www.youtube.com/watch?v=62LapaRe9S4)
-3. [Python 3](https://www.python.org/downloads/) no computador
-
-Este repositório **não contém ficheiros do jogo nem o mod original**. Só traz as alterações, que são aplicadas por cima do mod 2.5.3.
+**[Descarregar o mod (ACNH_PTPT_console.zip)](https://drive.google.com/file/d/1hz2UiTBTZsfKRzv5C4KUHr0fY7HVQRHn/view?usp=sharing)**, pronto a instalar.
 
 ## Instalação
 
+Precisas de uma Switch com Atmosphère e da tua própria cópia do jogo, atualizada para a 3.0.3.
+
+1. Descarrega o ficheiro e extrai-o.
+2. No cartão SD, apaga a pasta `atmosphere/contents/01006F8002326000`, se existir. A tua gravação não está aí.
+3. Copia a pasta `atmosphere` para a raiz do cartão SD.
+4. Põe a consola em inglês e abre o jogo.
+
+Para desinstalar, apaga a pasta `atmosphere/contents/01006F8002326000`.
+
+## Alternativa: criar o mod a partir do patch
+
+Este repositório só contém as alterações (`ptpt.patch`), que são aplicadas por cima do mod brasileiro **ACNH 2.5.3**, do canal [eu sou o depois](https://www.youtube.com/watch?v=62LapaRe9S4). O resultado é igual ao do download.
+
 1. Descarrega este repositório (**Code → Download ZIP**) e extrai-o.
 2. Extrai também o mod ACNH 2.5.3, sem alterar nada.
-3. Abre um terminal na pasta deste repositório e corre:
+3. Com o [Python 3](https://www.python.org/downloads/) instalado, abre um terminal na pasta do repositório e corre:
 
    ```
    pip install zstandard
    python aplicar.py "caminho/para/ACNH 2.5.3"
    ```
 
-4. No cartão SD, apaga a pasta `atmosphere/contents/01006F8002326000`, se existir. A tua gravação não está aí.
-5. Copia a pasta `saida/atmosphere` para a raiz do cartão SD.
-6. Põe a consola em inglês e abre o jogo.
-
-Para desinstalar, apaga a pasta `atmosphere/contents/01006F8002326000`.
+4. Instala a pasta `saida/atmosphere` como explicado acima.
 
 ## Encontraste um erro?
 
